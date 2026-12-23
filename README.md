@@ -138,18 +138,6 @@ transactions.
 | Transaction Costs | ₹1,601.13 |
 | Expectancy per Trade | ₹14.17 |
 
-### Cumulative Net PnL
-
-![Cumulative PnL](Cumulative_PnL.png)
-
-### Portfolio Drawdown
-
-![Portfolio Drawdown](Drawdown.png)
-
-### Individual Trade Analysis
-
-![Trade Analysis](Trade_Analysis.png)
-
 ## 8. Position Analysis
 
 | Metric | Long Spread | Short Spread |
